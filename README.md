@@ -16,7 +16,7 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 
 | Tier | Graphical Expression | Visual Character | Representative Implementations & Files |
 | :--- | :--- | :--- | :--- |
-| **Tier 1** | **Raw Non-Overlapping 4-Stroke** | Pure `S1`–`S4` strokes with no overlap shading; clean, open, and direct. | Desktop clock (`clock.py`), basic micro-LCD (`LCD_like_python_clock.py`), Senior Date-Trainer (`senior_date_trainer_clock.py`). |
+| **Tier 1** | **Raw Non-Overlapping 4-Stroke** | Pure `S1`–`S4` strokes with no overlap shading; clean, open, and direct. | Desktop clock (`A clock.py`), basic micro-LCD (`B LCD_like_python_clock.py`), Senior Date-Trainer (`D senior_date_trainer_clock.py`). |
 | **Tier 2** | **50% Dithered Gray Overlap** | Single-layer LCD with a 50% micro-checkerboard at `S2`/`S4` (light gray when single-active, black when dual-active). | Checkerboard micro-LCD (`micro_lcd_checkerboard_clock.py`), 8-wire 4×4 probe pen, 1-button scanner (`single_button_yn_interface.py`), 1:1 print sheet (`4segment_multidigit_lcd_sheet.pdf`). |
 | **Tier 3** | **Solid-Black Intersection** | Same 4 strokes, but `S2`/`S4` intersections turn solid black with full single-layer viewing angles. | Flip-up pen with rear zener mini-PCB, 4-wire "Zero-COM" dual-layer LCD, 4-piece calligraphy stamp set (ink overprint). |
 | **Tier 4** | **Short-Stroke `+L1 / +L2` Compromise** | Core 4 segments + 2 compact auxiliary strokes (`+L1` 60° arc on `0,2,6,8`; `+L2` waist on `2`) for effortless mechanical travel. | Easy-build club scoreboard (`scoreboard_lever_digits.py`), tiny `74HC00` logic helper PCB for LED displays. |
@@ -36,10 +36,10 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 ## 2. Applications Grouped by Visual Tier
 
 ### Tier 1: Raw Non-Overlapping 4-Stroke
-* **Fluid Desktop Clock (`clock.py`):** Borderless, always-on-top transparent desktop widget.
-* **"Fat-Finger" Wrist Phone Dialer (`wrist_phone_dialer.py`):** Divides tiny touchscreens into four oversized 2×2 spatial touch zones (`S2/Confirm` top-left preview window, `S3` top-right, `S1` bottom-left, `S4` bottom-right).
+* **Fluid Desktop Clock (`A clock.py`):** Borderless, always-on-top transparent desktop widget.
+* **"Fat-Finger" Wrist Phone Dialer (`C wrist_phone_dialer.py`):** Divides tiny touchscreens into four oversized 2×2 spatial touch zones (`S2/Confirm` top-left preview window, `S3` top-right, `S1` bottom-left, `S4` bottom-right).
 * **4-Button Direct-Draw Calculator Input:** Replaces cramped 10-key pads on calculator watches with 4 tactile stroke buttons (`S1`–`S4`) plus the existing Mode button as Enter.
-* **Senior Memory & Date-Recall Wall Clock (`senior_date_trainer_clock.py`):** A dignified daily memory game for older adults. While the wall clock always displays the time, the date window stays dark until the user presses the **single starting stroke** of today's final day digit (`S3` top wide bar for `2,5,9`; `S2` upper-left for `4,8`; `S1` lower-left for `0,3,6`; `S4` tall right stem for `1,7`) on an anatomical 4-button remote—building effortless muscle memory for 4-button numeric entry.
+* **Senior Memory & Date-Recall Wall Clock (`D senior_date_trainer_clock.py`):** A dignified daily memory game for older adults. While the wall clock always displays the time, the date window stays dark until the user presses the **single starting stroke** of today's final day digit (`S3` top wide bar for `2,5,9`; `S2` upper-left for `4,8`; `S1` lower-left for `0,3,6`; `S4` tall right stem for `1,7`) on an anatomical 4-button remote—building effortless muscle memory for 4-button numeric entry.
 
 ### Tier 2: 50% Dithered Gray Overlap (Single-Layer LCD Standard)
 * **8-Wire 4×4 Passive Matrix (100% Pin Efficiency):** Drives a full 3½-digit display (3 digits × 4 segments + 3 decimal points + 1 MSD `'1'` = **16 elements**) over **4 rows + 4 columns = 8 wires** with zero internal driver chips.
@@ -122,11 +122,11 @@ python micro_lcd_checkerboard_clock.py
 
 | File | Tier | Description |
 | :--- | :--- | :--- |
-| `clock.py` | Tier 1 | Borderless floating desktop clock. |
-| `LCD_like_python_clock.py` | Tier 1 | Scalable reflective micro-LCD simulator (4–12 mm). |
-| `wrist_phone_dialer.py` | Tier 1 | 2×2 spatial touch dialer for tiny wrist screens. |
+| `A python clock.py` | Tier 1 | Borderless floating desktop clock. |
+| `B LCD_like_python_clock.py` | Tier 1 | Scalable reflective micro-LCD simulator (4–12 mm). |
+| `C wrist_phone_dialer.py` | Tier 1 | 2×2 spatial touch dialer for tiny wrist screens. |
 Wees voorzichtig met code.
-| senior_date_trainer_clock.py | Tier 1 | Wall clock & anatomical 4-button remote memory game. |
+| D senior_date_trainer_clock.py | Tier 1 | Wall clock & anatomical 4-button remote memory game. |
 | micro_lcd_checkerboard_clock.py | Tier 2 | Micro-LCD simulator with 50% dithered S2/S4 overlap. |
 | single_button_yn_interface.py | Tier 2 | 1-button single-window segment scanner & y/n confirm. |
 | generate_multidigit_lcd_sheet.py | Tier 2 / 4 | Generates 1:1 scale A4 vector PDFs (reportlab). |
