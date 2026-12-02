@@ -16,7 +16,7 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 
 | Tier | Graphical Expression | Visual Character | Representative Implementations & Files |
 | :--- | :--- | :--- | :--- |
-| **Tier 1** | **Raw Non-Overlapping 4-Stroke** | Pure `S1`–`S4` strokes with no overlap shading; clean, open, and direct. | Desktop clock (`A clock.py`), basic micro-LCD (`B LCD_like_python_clock.py`), Senior Date-Trainer (`D senior_date_trainer_clock.py`). |
+| **Tier 1** | **Raw Non-Overlapping 4-Stroke** | Pure `S1`–`S4` strokes with no overlap shading; clean, open, and direct. | Desktop Clock (`A python clock.py`), Basic Micro-LCD (`B LCD_like_python_clock.py`), C Fat Finger Numerical (`wrist_phone_dialer.py`), Senior Date-Trainer (`D senior_date_trainer_clock.py`). |
 | **Tier 2** | **50% Dithered Gray Overlap** | Single-layer LCD with a 50% micro-checkerboard at `S2`/`S4` (light gray when single-active, black when dual-active). | Checkerboard micro-LCD (`micro_lcd_checkerboard_clock.py`), 8-wire 4×4 probe pen, 1-button scanner (`single_button_yn_interface.py`), 1:1 print sheet (`4segment_multidigit_lcd_sheet.pdf`). |
 | **Tier 3** | **Solid-Black Intersection** | Same 4 strokes, but `S2`/`S4` intersections turn solid black with full single-layer viewing angles. | Flip-up pen with rear zener mini-PCB, 4-wire "Zero-COM" dual-layer LCD, 4-piece calligraphy stamp set (ink overprint). |
 | **Tier 4** | **Short-Stroke `+L1 / +L2` Compromise** | Core 4 segments + 2 compact auxiliary strokes (`+L1` 60° arc on `0,2,6,8`; `+L2` waist on `2`) for effortless mechanical travel. | Easy-build club scoreboard (`scoreboard_lever_digits.py`), tiny `74HC00` logic helper PCB for LED displays. |
