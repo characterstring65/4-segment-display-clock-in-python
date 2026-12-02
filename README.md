@@ -133,7 +133,7 @@ python micro_lcd_checkerboard_clock.py
 | scoreboard_lever_digits.py | Tier 4 | Visualizes the 4 lamellae + short-stroke levers (+L1, +L2). |
 | xiao_4segment_wristband.ino | Tier 2 | Starter Arduino sketch for Seeed XIAO 4×4 LED wristband. |
 💡 Intermezzo — Binary Finger Mnemonic for Ohm's Law ($U = I \times R$):
-Spoken aloud with a calm pause—"U... I-R" ("You... I times R")—Ohm's Law can also be counted in binary on a QWERTY keyboard: count 1 (01) with your right index finger on U, count 2 (10) with your right middle finger on I, and carry over to your left index finger on R. U — I — R ($U = I \times R$).
+Spoken aloud with a calm pause—"U... I-R" ("You... I times R")—Ohm's Law can also be counted in binary on a QWERTY keyboard: count 1 (01) with your right index finger on U, count 2 (10) with your right middle finger on I, and since any digital computer works principally with two possibilities you will have to switch, carry over to your left index finger on R. U — I — R ($U = I \times R$).
 
 ## 4. Maker's Corner: Fun & Low-Cost DIY Tips
 
