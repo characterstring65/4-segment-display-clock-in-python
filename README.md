@@ -125,7 +125,6 @@ python micro_lcd_checkerboard_clock.py
 | `A python clock.py` | Tier 1 | Borderless floating desktop clock. |
 | `B LCD_like_python_clock.py` | Tier 1 | Scalable reflective micro-LCD simulator (4–12 mm). |
 | `C wrist_phone_dialer.py` | Tier 1 | 2×2 spatial touch dialer for tiny wrist screens. |
-Wees voorzichtig met code.
 | D senior_date_trainer_clock.py | Tier 1 | Wall clock & anatomical 4-button remote memory game. |
 | micro_lcd_checkerboard_clock.py | Tier 2 | Micro-LCD simulator with 50% dithered S2/S4 overlap. |
 | single_button_yn_interface.py | Tier 2 | 1-button single-window segment scanner & y/n confirm. |
