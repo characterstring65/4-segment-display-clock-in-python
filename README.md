@@ -56,8 +56,8 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 
 
 ### Tier 3: Solid-Black Intersection
-* **Segment-Press Input Calculator:**
-(`J kids_4seg_calculator.py`)
+* **Segment-Flip-Input Calculator:**
+Numbers in by choosing the segments (`J kids_4seg_calculator.py`).
 * **Flip-Up Pen LCD with Rear Semi-Circular Mini-PCB (Zero Extra Hinge Wires):**  
 Designed for an 8 mm pen chassis (6 mm internal hinge zone + 2 mm transition bridge), the display leaves a natural **semi-circular cavity** behind the glass when recessed halfway into the barrel. By etching the `S2`/`S4` intersection as a **single solid island** and routing just **3 short local pins** (`S2`, `S4`, and the shared island) from the rear edge of the glass to a tiny SMD zener-bridge strip PCB in that cavity, the intersection turns **solid black** with full single-layer viewing angles and **zero extra wires** through the hinge:
   ```text
