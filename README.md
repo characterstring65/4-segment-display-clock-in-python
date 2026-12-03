@@ -38,7 +38,6 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 ### Tier 1: Raw Non-Overlapping 4-Stroke
 * **Fluid Desktop Clock (`A clock.py`):** Borderless, always-on-top transparent desktop widget.
 * **"Fat-Finger" Wrist Phone Dialer (`C wrist_phone_dialer.py`):** Divides tiny touchscreens into four oversized 2×2 spatial touch zones (`S2/Confirm` top-left preview window, `S3` top-right, `S1` bottom-left, `S4` bottom-right).
-* **4-Button Direct-Draw Calculator Input:** Replaces cramped 10-key pads on calculator watches with 4 tactile stroke buttons (`S1`–`S4`) plus the existing Mode button as Enter.
 * **Senior Memory & Date-Recall Wall Clock (`D senior_date_trainer_clock.py`):** A dignified daily memory game for older adults. While the wall clock always displays the time, the date window stays dark until the user presses the **single starting stroke** of today's final day digit (`S3` top wide bar for `2,5,9`; `S2` upper-left for `4,8`; `S1` lower-left for `0,3,6`; `S4` tall right stem for `1,7`) on an anatomical 4-button remote—building effortless muscle memory for 4-button numeric entry.
 
 ### Tier 2: 50% Dithered Gray Overlap (Single-Layer LCD Standard)
@@ -67,7 +66,8 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 * **Modular 4-Piece Calligraphy Stamp Set:** Four transparent acrylic stamp blocks (`S1`–`S4`) aligned with an L-guide naturally deposit a **double layer of ink** where `S2` and `S4` overlap, creating rich letterpress tonal depth.
 
 ### Tier 4 & Tier 5: Mechanical Scoreboard Linkages & Logic Helper PCBs
-* **Mechanical Club Scoreboard (`scoreboard_lever_digits.py`):** Uses a flat, wind-proof front cutout mask with 4 counterweighted sliding lamellae driven by a **2-motor plotter shuttle** along a 32-pin bottom bus (saving 14 motors). Passive pivoting wooden levers behind the mask drive auxiliary filler pieces with zero extra motors or code:
+* **4-Button Direct-Draw Calculator Input:** Replaces cramped 10-key pads on calculator watches with 4 tactile stroke buttons (`S1`–`S4`) plus the existing Mode button as Enter.
+* * **Mechanical Club Scoreboard (`scoreboard_lever_digits.py`):** Uses a flat, wind-proof front cutout mask with 4 counterweighted sliding lamellae driven by a **2-motor plotter shuttle** along a 32-pin bottom bus (saving 14 motors). Passive pivoting wooden levers behind the mask drive auxiliary filler pieces with zero extra motors or code:
   * **Tier 4 (Option A — Short-Stroke Compromise):** A compact `60°` upper-left arc (`+L1` for `0, 2, 6, 8`) and short diagonal waist (`+L2` for `2`) that glide lightly with minimal travel for easy club assembly.
   * **Tier 5 (Option B — Advanced Multi-Lever Closure):** Extended guide tracks and linkages (such as a `180°` lower-loop closure on `0, 6, 8`) for workshops seeking an even more closed silhouette within the physical limits of sliding lamellae.
 * **Tiny Logic Helper PCB for LED Displays (Tier 4 Electronic Equivalent):** A postage-stamp `74HC00` quad-NAND board listening to `S1`–`S4` automatically drives hand-ground acrylic LED lenses for `L1` and `L2`:
