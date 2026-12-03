@@ -8,7 +8,7 @@ class Kids4SegCalculator:
         self.root.configure(bg="#2b6cb0")
         self.root.resizable(False, False)
 
-        self.lcd_bg, self.seg_black, self.seg_gray, self.seg_ghost = "#cfd9cc", "#181d18", "#7e8a7d", "#bcc7b9"
+        self.lcd_bg, self.seg_black, self.seg_gray, self.seg_ghost = "#cfd9cc", "#181d18", "#181d18", "#bcc7b9"
         self.digits_map = {
             ('S1',): '0', ('S4',): '1', ('S1', 'S3'): '2', ('S1', 'S3', 'S4'): '3', ('S2', 'S4'): '4',
             ('S1', 'S2', 'S3'): '5', ('S1', 'S2'): '6', ('S3', 'S4'): '7', ('S1', 'S2', 'S3', 'S4'): '8', ('S2', 'S3', 'S4'): '9'
