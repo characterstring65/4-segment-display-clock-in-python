@@ -118,11 +118,11 @@ Because the upper blank zone aligns horizontally across adjacent digits, a singl
 3. Zero-Risk Non-Galvanic Coupling (Fire Safety, Sealing & Thermal Isolation):
 Because the readout is purely optical with no electrical conductors crossing the enclosure boundary, external monitoring equipment remains completely non-galvanically isolated from the display's drive electronics. This eliminates electrical fire or spark hazards in sensitive environments, prevents fluid or gas ingress by avoiding drilled wire feedthroughs on sealed housings, and blocks unwanted thermal conduction paths between the instrument and external sensors.
 
-### Optical One-State Detection (`1` vs. All Other Digits)
+4. Optical One-State Detection (`1` vs. All Other Digits)
 The exact same non-galvanic principle applies to the numeral **`1`**. Because **`1`** activates exclusively the right-hand vertical stem (**`S4`**), the entire left and lower zone occupied by **`S1`**, **`S2`**, and **`S3`** remains completely blank—whereas **`0`** and every digit from **`2`** through **`9`** illuminate at least one stroke within that `S1`/`S2`/`S3` region:
 * **Single-Sensor `1`-Detection:** Placing a single photodetector (or narrow lightguide) across the `S1`/`S2`/`S3` zone reliably detects when a digit equals **`1`** (blank/unlit across all three strokes) versus **`0` or `2`–`9`** (at least one stroke active), preserving the exact same non-galvanic fire-safety, enclosure-sealing, and thermal-isolation benefits.
 
-4. Repository Index & Running the Simulators
+5. Repository Index & Running the Simulators
 
 💡 Intermezzo — A Geeky Mnemonic & Binary Finger Joke ($U = I \times R$):
 Before jumping into the DIY workbench, here is a playful easter egg for the multimeter shunt equation mentioned earlier. Spoken aloud with a calm, dramatic pause—"U... I-R" (sounding like "You... I times R")—Ohm's Law already has a nice ring to it. Better yet, you can "count" it out in binary on a standard QWERTY keyboard:
@@ -150,7 +150,7 @@ scoreboard_lever_digits.py	Tier 4	Visualizes the 4 lamellae + short-stroke lever
 xiao_4segment_wristband.ino	Tier 2	Starter Arduino sketch for Seeed XIAO 4×4 LED wristband.
 
 
-5. Maker's Corner: Fun & Low-Cost DIY Tips
+6. Maker's Corner: Fun & Low-Cost DIY Tips
 
 💡 Good to Know — Custom LCD Glass in Small Batches Is Surprisingly Affordable:
 Many makers assume custom LCD displays require massive factory runs and prohibitive tooling fees. In reality, when a display uses simple single-layer ITO etching, generous trace tolerances, and a minimal pin count (such as this 4-segment architecture), small-batch custom glass fabrication is remarkably inexpensive—well within reach for hobbyists, local clubs, and small-series prototypes.
@@ -211,7 +211,7 @@ Standard 7-segment electromechanical displays become overly bulky and expensive 
 To help blind or visually impaired individuals quickly locate and distinguish identical-feeling household items (such as spice jars, medicine boxes, cans, or folders), simple high-contrast numbered stickers can be placed around their living space and scanned with a smartphone camera or smart glasses running lightweight AI vision:
 	• Unambiguous Identification: Instead of relying on error-prone visual guessing in dim lighting or at awkward angles, the camera locks onto the crisp printed number and reads out its assigned label or audio note (e.g., "Item 14 — Tomato soup").
 	• Natural Synergy with 4-Segment Numerals: Because these fluid 4-segment glyphs (0–9) have a highly distinctive geometric signature that never collides with standard packaging text or barcodes, lightweight vision models can detect and decode them at a glance—acting like human-readable fiducial markers.
-11. Optical Binary Trainer with a Simple Microcontroller (Replacing Toggle Switches) — *(Tier 1 & Tier 2)* 
+12. Optical Binary Trainer with a Simple Microcontroller (Replacing Toggle Switches) — *(Tier 1 & Tier 2)* 
     Because both **`0`** (upper half blank) and **`1`** (`S1`/`S2`/`S3` zone blank) can be detected optically using just two sensors per digit, any multi-digit 4-segment display doubles as a non-contact **binary I/O port** (`0` and `1` states across multiple bit positions):
     * **Hands-On Binary Practice Without Toggle Switches:** Instead of wiring banks of mechanical toggle switches to practice binary numbers on a simple microcontroller (such as an ATtiny, Arduino, or PIC), makers can use a multi-digit 4-segment keypad/display setup to enter and read out larger multi-bit numbers cleanly.
     * **Visual + Electronic Feedback:** The microcontroller reads the optical `0`/`1` sensors (or mirrors the entered digits directly onto the display), giving learners an intuitive, tactile way to step through larger binary values, bit shifts, and simple logic operations.
