@@ -118,7 +118,8 @@ Because the upper blank zone aligns horizontally across adjacent digits, a singl
 3. Zero-Risk Non-Galvanic Coupling (Fire Safety, Sealing & Thermal Isolation):
 Because the readout is purely optical with no electrical conductors crossing the enclosure boundary, external monitoring equipment remains completely non-galvanically isolated from the display's drive electronics. This eliminates electrical fire or spark hazards in sensitive environments, prevents fluid or gas ingress by avoiding drilled wire feedthroughs on sealed housings, and blocks unwanted thermal conduction paths between the instrument and external sensors.
 
-4. Optical One-State Detection (`1` vs. All Other Digits)
+4. Native Optical One-State Detection (`1` vs. All Other Digits)
+
 The exact same non-galvanic principle applies to the numeral **`1`**. Because **`1`** activates exclusively the right-hand vertical stem (**`S4`**), the entire left and lower zone occupied by **`S1`**, **`S2`**, and **`S3`** remains completely blank—whereas **`0`** and every digit from **`2`** through **`9`** illuminate at least one stroke within that `S1`/`S2`/`S3` region:
 * **Single-Sensor `1`-Detection:** Placing a single photodetector (or narrow lightguide) across the `S1`/`S2`/`S3` zone reliably detects when a digit equals **`1`** (blank/unlit across all three strokes) versus **`0` or `2`–`9`** (at least one stroke active), preserving the exact same non-galvanic fire-safety, enclosure-sealing, and thermal-isolation benefits.
 
