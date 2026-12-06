@@ -225,7 +225,7 @@ To help blind or visually impaired individuals quickly locate and distinguish id
       Restricting digits to `0`–`3` doubles the bit density per character while keeping optical decoding simple:
       * **`0` and `1`:** Detected via the standard upper-half blank zone (`0`) and `S1`/`S2`/`S3` blank zone (`1`).
       * **`2` (`S1 + S3`):** Isolated by combining **`S3` active** with **`S2` (and `S4`) blank** alongside the non-zero condition.
-      * **`3` (`S1 + S3 + S4`):** Detected with a straightforward 3-input **`AND`** across **`S1`**, **`S3`**, and **`S4`**.
+      * **`3` (`S1 + S3 + S4`):** Detected with a straightforward 4-input **`AND`** across **`S1`**, **`S3`**, and **`S4`** and the inverse **`S2`**.
       This allows a compact microcontroller to compress binary words into half as many digits while learners practice base-4 arithmetic.
     * **4 Bits per Digit — Full Hexadecimal / Base-16 (`0`–`15`):**  
       For maximum density, reading all four strokes (**`S1`**, **`S2`**, **`S3`**, **`S4`**) as four independent optical bit channels unlocks all $2^4 = 16$ states per digit—turning every single character cell into a native 4-bit hexadecimal I/O nibble.
