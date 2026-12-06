@@ -1,6 +1,10 @@
 
 
 
+<img width="631" height="130" alt="simple numbers" src="https://github.com/user-attachments/assets/b4130467-e837-47ab-8978-dde201818732" />
+
+
+
 # 4-Segment Display Architecture (The 6 Visual Tiers)
 
 An ultra-minimalist numeric display architecture built in Python and engineered for low-pin-count hardware, optical wearables, mechanical club scoreboards, and tactile interfaces. Using a custom, fluid **4-segment matrix** ($2^4 = 16$ states), it achieves effortless legibility at the absolute mathematical minimum required to distinguish the digits `0` through `9`.
