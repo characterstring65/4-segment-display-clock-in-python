@@ -230,6 +230,13 @@ To help blind or visually impaired individuals quickly locate and distinguish id
       This allows a compact microcontroller to compress binary words into half as many digits while learners practice base-4 arithmetic.
     * **4 Bits per Digit — Full Hexadecimal / Base-16 (`0`–`15`):**  
       For maximum density, reading all four strokes (**`S1`**, **`S2`**, **`S3`**, **`S4`**) as four independent optical bit channels unlocks all $2^4 = 16$ states per digit—turning every single character cell into a native 4-bit hexadecimal I/O nibble.
+14. Hardware Click-Counter Display for Computer Mice (`0`–`3` Clicks via Two Flip-Flops) — *(Tier 1 / LED DIY)*:
+    When a computer lags after clicking the left mouse button wich is normal also ment for multi-clicking, it is often unclear whether a single, double, or triple click actually registered electrically—leading to frustrating accidental extra clicks. A miniature 1-digit 4-segment LED display mounted on the mouse (or routed via a thin wire from the switch) solves this using just **two binary flip-flops** (`Q0`, `Q1`) with an automatic RC auto-reset after a few seconds, powered directly from the mouse's **5V USB supply**:
+    * **Minimal Gate Drive for `0`, `1`, `2`, and `3`:**
+      * **`S1` (active on `0`, `2`, `3`):** Driven via two isolating diodes from **`¬Q0` OR `Q1`**.
+      * **`S3` (active on `2`, `3`):** Driven directly from **`Q1`**.
+      * **`S4` (active on `1`, `3`):** Driven directly from **`Q0`** (or via an **`AND`** gate `Q1 ∧ Q0` if isolating specific states).
+    * **Instant Tactile & Visual Feedback:** Every physical switch closure immediately increments the readout (`0 → 1 → 2 → 3`) before auto-clearing back to `0` after a short pause—eliminating guesswork on slow or busy systems. An ingenius system would be mounted between USB male and female plug near the computer.
 
 License
 
