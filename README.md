@@ -225,7 +225,7 @@ To help blind or visually impaired individuals quickly locate and distinguish id
     * **2 Bits per Digit — Quaternary / Base-4 (`0`, `1`, `2`, `3`):**  
       Restricting digits to `0`–`3` doubles the bit density per character while keeping optical decoding simple:
       * **`0` and `1`:** Detected via the standard upper-half blank zone (`0`) and `S1`/`S2`/`S3` blank zone (`1`).
-      * **`2` (`S1 + S3`):** Isolated by combining **`S3` active** with **`S2` (and `S4`) blank** alongside the non-zero condition.
+      * **`2` (`S1 + S3`):** Isolated by combining **`S3` active** with **`S2` (and `S4`) blank** alongside the non-zero condition when only cyphers or, when using more characters, S1,S3 with inverse S2, inverse S4 to a 4 input AND.
       * **`3` (`S1 + S3 + S4`):** Detected with a straightforward 4-input **`AND`** across **`S1`**, **`S3`**, and **`S4`** and the inverse **`S2`**.
       This allows a compact microcontroller to compress binary words into half as many digits while learners practice base-4 arithmetic.
     * **4 Bits per Digit — Full Hexadecimal / Base-16 (`0`–`15`):**  
