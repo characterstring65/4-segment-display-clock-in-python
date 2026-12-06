@@ -1,6 +1,5 @@
-<img width="181" height="199" alt="S2" src="https://github.com" />
 
-<img width="1400" height="1020" alt="tier1_all_digits_clock_style" src="https://github.com" />
+
 
 # 4-Segment Display Architecture (The 6 Visual Tiers)
 
