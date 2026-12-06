@@ -55,7 +55,8 @@ Every simulator, printable test sheet, and hardware implementation in this repos
   * **Anatomical 4-Key Digit Builder (`S1`–`S4`):** Four buttons arranged in the physical shape of a digit (`S3` top bar, `S2` upper-left, `S1` lower-left, `S4` tall right stem) let children "draw" each numeral directly onto a classic greenish-gray **Tier 2 reflective LCD** (complete with 50% gray `S2`/`S4` overlap shading).
   * **4-Key Math Cluster (`+`, `−`, `÷`, and the 4-Stage `= / OK / × / C` Multi-Tap Key):** Saves even more space on the tiny watch case by combining four actions into one smart button—**1st press:** confirm digit; **2nd press:** confirm full number / calculate (`=`); **3rd press:** multiply (`×`); **4th press:** clear (`C`).
 
-<img width="1110" height="1200" alt="4segment_12_glyphs_overview" src="https://github.com" />
+<img width="1110" height="1200" alt="G 4segment_12_glyphs_overview" src="https://github.com/user-attachments/assets/4d9a5659-cd75-4952-bce3-545a9329ef8f" />
+
 
 ### Tier 3: Solid-Black Intersection
 * **Flip-Up Pen LCD with Rear Semi-Circular Mini-PCB (Zero Extra Hinge Wires):**  
