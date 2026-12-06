@@ -219,6 +219,16 @@ To help blind or visually impaired individuals quickly locate and distinguish id
     Because both **`0`** (upper half blank) and **`1`** (`S1`/`S2`/`S3` zone blank) can be detected optically using just two sensors per digit, any multi-digit 4-segment display doubles as a non-contact **binary I/O port** (`0` and `1` states across multiple bit positions):
     * **Hands-On Binary Practice Without Toggle Switches:** Instead of wiring banks of mechanical toggle switches to practice binary numbers on a simple microcontroller (such as an ATtiny, Arduino, or PIC), makers can use a multi-digit 4-segment keypad/display setup to enter and read out larger multi-bit numbers cleanly.
     * **Visual + Electronic Feedback:** The microcontroller reads the optical `0`/`1` sensors (or mirrors the entered digits directly onto the display), giving learners an intuitive, tactile way to step through larger binary values, bit shifts, and simple logic operations.
+13. Scaling Up the Optical Trainer: Quaternary (Base-4) & Hexadecimal (Base-16) Modes — *(DIY Bonus Escapade)*: 
+    Makers who want to pack more bits into each digit cell on a simple microcontroller can extend the optical binary trainer into higher number bases without changing the display hardware:
+    * **2 Bits per Digit — Quaternary / Base-4 (`0`, `1`, `2`, `3`):**  
+      Restricting digits to `0`–`3` doubles the bit density per character while keeping optical decoding simple:
+      * **`0` and `1`:** Detected via the standard upper-half blank zone (`0`) and `S1`/`S2`/`S3` blank zone (`1`).
+      * **`2` (`S1 + S3`):** Isolated by combining **`S3` active** with **`S2` (and `S4`) blank** alongside the non-zero condition.
+      * **`3` (`S1 + S3 + S4`):** Detected with a straightforward 3-input **`AND`** across **`S1`**, **`S3`**, and **`S4`**.
+      This allows a compact microcontroller to compress binary words into half as many digits while learners practice base-4 arithmetic.
+    * **4 Bits per Digit — Full Hexadecimal / Base-16 (`0`–`15`):**  
+      For maximum density, reading all four strokes (**`S1`**, **`S2`**, **`S3`**, **`S4`**) as four independent optical bit channels unlocks all $2^4 = 16$ states per digit—turning every single character cell into a native 4-bit hexadecimal I/O nibble.
 
 License
 
