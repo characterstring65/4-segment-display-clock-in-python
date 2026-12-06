@@ -77,7 +77,7 @@ Wees voorzichtig met code.
 	• $\text{L1} = S1 \land (\neg S3 \lor (\neg S2 \land \neg S4))$
 	• $\text{L2} = S1 \land S3 \land \neg S2 \land \neg S4$
 
-Tier 6: Iconic & Calligraphically Complete (High-End Decoded LCDs)
+### Tier 6: Iconic & Calligraphically Complete (High-End Decoded LCDs)
 
 • Scalable to Premium Multi-Segment Modules: This 4-line encoding also serves as a clean, low-pin-count foundation for higher-end LCD designs—where an onboard decoder chip translates the four incoming drive wires into a larger array of finely tailored sub-segments, delivering near-ideal, calligraphically complete typography without increasing external pin count.
 • Stockpile "Blank-PCB-on-Glass" Semi-Finished Modules (Post-Assembly Patterning):
