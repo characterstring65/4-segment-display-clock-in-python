@@ -63,7 +63,6 @@ Every simulator, printable test sheet, and hardware implementation in this repos
   S2 ──[ Z1 ]──┬──► Shared Intersection Island (Solid Black)
   S4 ──[ Z2 ]──┘         └──[ ~1–2 MΩ ITO Bleed ]──► Backplane (COM)
   ```
-* **4-Wire "Zero-COM" Single-Digit Dual-Layer LCD:** Cross-wires two stacked thin LCD cells in a closed loop across 4 external terminals (`W1`–`W4`), eliminating the `COM` line while achieving true solid-black overlaps without silicon chips.
 * **Modular 4-Piece Calligraphy Stamp Set:** Four transparent acrylic stamp blocks (`S1`–`S4`) aligned with an L-guide naturally deposit a **double layer of ink** where `S2` and `S4` overlap, creating rich letterpress tonal depth.
 
 ### Tier 4 & Tier 5: Mechanical Scoreboard Linkages & Logic Helper PCBs
@@ -114,10 +113,15 @@ Core Principle
 Practical Implementation Architectures
 
 1. Single-Digit Optical Trigger (= 0 vs. > 0):
+
 Mounting a single miniature photodiode or phototransistor directly over the upper half of a target digit provides immediate, zero-wire state detection. This is ideal for safety interlocks, end-of-count alarms, or automated shutoffs on sealed instruments where tapping into internal PCB traces is undesirable or prohibited.
+
 2. Multi-Digit Optical Bus (0000 vs. > 0):
+
 Because the upper blank zone aligns horizontally across adjacent digits, a single narrow acrylic (PMMA) lightguide strip laid across the upper half of an entire multi-digit display—terminated by a single photodetector at one end—monitors the entire numeric register simultaneously. If any digit changes from 0 to 1–9, the lightguide immediately registers the state change.
+
 3. Zero-Risk Non-Galvanic Coupling (Fire Safety, Sealing & Thermal Isolation):
+
 Because the readout is purely optical with no electrical conductors crossing the enclosure boundary, external monitoring equipment remains completely non-galvanically isolated from the display's drive electronics. This eliminates electrical fire or spark hazards in sensitive environments, prevents fluid or gas ingress by avoiding drilled wire feedthroughs on sealed housings, and blocks unwanted thermal conduction paths between the instrument and external sensors.
 
 4. Native Optical One-State Detection (1 vs. All Other Digits)
