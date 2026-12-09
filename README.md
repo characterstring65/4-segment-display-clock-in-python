@@ -243,6 +243,39 @@ When a computer lags during single, double, or triple clicks, it is often unclea
    Because the digits **`1` through `4`** (`1`: `S4`, `2`: `S1+S3`, `3`: `S1+S3+S4`, `4`: `S2+S4`) map cleanly onto the four strokes in the sequence **`S4 → S3 → S1 → S2`**, you can build a simple 4-position rotary selector (e.g., *Off / Low / Medium / High* or 4 preset modes) in either direction without a dedicated decoder chip:
    * **Switch → Display (Manual Input with Diodes):** Wire a 4-position rotary switch directly to your four target outputs (`1`–`4`), and add **6 cheap signal diodes** (`1N4148`) feeding the segment lines (`1` → `S4`; `2` → `S1, S3`; `3` → `S1, S3, S4`; `4` → `S2, S4`). Turning the switch activates each output cleanly while lighting up the matching numeral on an LED display.
    * **Display → 4 Contacts (Passive Tap-Off with 3 Resistors):** When the display itself drives 4 external relays, optocouplers, or control inputs over the existing 4 segment wires, you can decode positions `1`–`4` with minimal passive parts: tap **`S4`** for **`1`**, **`S1`** (or **`S3`**) for **`2`**, **`S2`** (exclusively active on `4` within this range!) for **`4`**, and combine **`S1 + S3 + S4`** through **three summing resistors** into a threshold trigger (transistor/comparator) as a simple 3-input resistor-AND to detect **`3`**.
+16. **Noise-Immune 6-Step Analog DAC Over 4 Display Wires (`0`–`5` Resistor Network) — (Tier 1 / LED DIY):**  
+   If your end goal is to transmit a **6-step analog control voltage** (`0` through `5`) over a long cable run—while simultaneously giving the operator a crisp numeric readout right at the control point—you do not need a microcontroller, PWM filter, or digital-to-analog converter IC at the receiving end. By tapping the four existing LED segment lines (`S1`–`S4`) through just **three weighted resistors** into a low-impedance **`100 Ω` shunt resistor** at the destination, the 4-segment matrix doubles as a native, interference-free **6-level DAC**:
+   * **Why `S1`–`S4` Form an Exact `1–2–3` Weighted Sum for `0`–`5`:**  
+     Because `S1` only participates in the lower loop of `0`, `2`, `3`, and `5` without adding unique step weight, **`S1` is left completely unconnected**. Assigning conductance weights of **`1`** to `S4`, **`2`** to `S3`, and **`3`** to `S2` yields a linear 6-step staircase (`0, 1, 2, 3, 4, 5`) with zero logic gates:
+     * **`0`** (`S1`) → Weight **`0`**
+     * **`1`** (`S4`) → Weight **`1`** (`S4`)
+     * **`2`** (`S1 + S3`) → Weight **`2`** (`S3`)
+     * **`3`** (`S1 + S3 + S4`) → Weight **`3`** (`S3 + S4`)
+     * **`4`** (`S2 + S4`) → Weight **`4`** (`S2 + S4`)
+     * **`5`** (`S1 + S2 + S3`) → Weight **`5`** (`S2 + S3`)
+   * **Practical E12 Resistor Values (5.0 V Drive into `100 Ω` Load):**  
+     To prevent the fixed `100 Ω` load resistor from compressing the upper steps, choose series resistors roughly 15× to 47× larger than `100 Ω`. Using standard off-the-shelf **E12 resistors** (`S4 = 4.7 kΩ`, `S3 = 2.2 kΩ`, `S2 = 1.5 kΩ`, and `S1 = open`) produces a clean **~0.10 V per step** (`0.00 V` to `0.50 V`) across the `100 Ω` receiver resistor—ready to be buffered and scaled (`10×` for `0–5 V` or `20×` for `0–10 V`) by a standard non-inverting op-amp:
+
+     | Digit | Active Lines | Resistor Sum | Voltage Across `100 Ω` *(5.0 V Supply)* | Step Size | Buffered `10×` Op-Amp Output |
+     | :--- | :--- | :--- | :--- | :--- | :--- |
+     | **`0`** | `S1` *(open)* | None | **0.000 V** | — | **0.00 V** |
+     | **`1`** | `S4` | `4.7 kΩ` | **0.104 V** | +0.104 V | **1.04 V** |
+     | **`2`** | `S3` | `2.2 kΩ` | **0.217 V** | +0.113 V | **2.17 V** |
+     | **`3`** | `S3 + S4` | `2.2 kΩ ∥ 4.7 kΩ` | **0.313 V** | +0.096 V | **3.13 V** |
+     | **`4`** | `S2 + S4` | `1.5 kΩ ∥ 4.7 kΩ` | **0.404 V** | +0.091 V | **4.04 V** |
+     | **`5`** | `S2 + S3` | `1.5 kΩ ∥ 2.2 kΩ` | **0.504 V** | +0.100 V | **5.04 V** |
+
+   * **Isolating the LEDs & Wiring Over Distance:**  
+     When tapping a shared LED display, place a small signal diode (`1N4148`) in series with each resistor branch (or tap the high-side `5.0 V` drive lines upstream of the LED current-limiting resistors) so the LED forward voltage (~2.0 V) does not clamp the resistor ladder. Terminating the cable directly into **`100 Ω` to GND** at the receiver keeps line impedance low, making long wire runs naturally immune to electromagnetic hum and crosstalk:
+
+     ```text
+     [5V Segment Drive + Local 1-Digit LED Display]
+       ├── S1 ──► (LED only — leave open for DAC)
+       ├── S4 ──[ 1N4148 ]──[ 4.7 kΩ ]──┐
+       ├── S3 ──[ 1N4148 ]──[ 2.2 kΩ ]──┼──► V_step (~0.10 V/step) ──► [ Op-Amp Buffer ]
+       ├── S2 ──[ 1N4148 ]──[ 1.5 kΩ ]──┘         │
+       └── GND ───────────────────────────────────┴──[ 100 Ω ]──► GND (Receiver End)
+     ```
 
 License
 
