@@ -1,7 +1,8 @@
 
 
 
-<img width="631" height="130" alt="simple numbers" src="https://github.com" />
+<img width="1110" height="1200" alt="G 4segment_12_glyphs_overview (1)" src="https://github.com/user-attachments/assets/e3e0c0b3-e23a-46d0-94f1-0f0478275147" />
+
 
 # 4-Segment Display Architecture
 
@@ -18,6 +19,12 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 | Tier | Graphical Expression | Visual Character | Representative Implementations & Files |
 | :--- | :--- | :--- | :--- |
 | **Tier 1** | **Raw Non-Overlapping 4-Stroke** | Pure `S1`–`S4` strokes with no overlap shading; clean, open, and direct. | Desktop Clock (`A python clock.py`), Desktop LCD Clock (`A the LCD look 4 segment clock.py`), Basic Micro-LCD (`B LCD_like_python_clock.py`), Fat Finger Numerical (`C wrist_phone_dialer.py`), Senior Date-Trainer (`D senior_date_trainer_clock.py`), Zero-IC Mouse Click Counter (`mouse_click_direct.pyw`). |
+
+
+
+<img width="631" height="130" alt="simple numbers (1)" src="https://github.com/user-attachments/assets/80a7d682-97ef-47c5-ab1d-b2949369fd90" />
+
+
 | **Tier 2** | **50% Dithered Gray Overlap** | Single-layer LCD with a 50% micro-checkerboard at `S2`/`S4` (light gray when single-active, black when dual-active). | Checkerboard micro-LCD (`micro_lcd_checkerboard_clock.py`), 8-wire 4×4 probe pen, 1-button scanner (`E single_button_yn_interface.py`), 1:1 print sheet (`F 4segment_multidigit_lcd_sheet.pdf`), picture digits (`G 4segment_12_glyphs_overview.png`), kids' calculator watch (`J kids_4seg_calculator.py`). |
 | **Tier 3** | **Solid-Black Intersection** | Same 4 strokes, but `S2`/`S4` intersections turn solid black with full single-layer viewing angles. | Flip-up pen with rear zener mini-PCB, 4-wire "Zero-COM" dual-layer LCD, 4-piece calligraphy stamp set (ink overprint). |
 | **Tier 4** | **Short-Stroke `+L1 / +L2` Compromise** | Core 4 segments + 2 compact auxiliary strokes (`+L1` 60° arc on `0,2,6,8`; `+L2` waist on `2`) for effortless mechanical travel. | Easy-build club scoreboard (`scoreboard_lever_digits.py`), tiny `74HC00` logic helper PCB for LED displays. |
