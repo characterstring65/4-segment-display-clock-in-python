@@ -1,3 +1,4 @@
+<img width="1024" height="1054" alt="digit general (1)" src="https://github.com/user-attachments/assets/a60302c1-1255-4fb7-a887-af85ba93fe44" />
 
 
 
@@ -105,6 +106,10 @@ Because S4 crosses S3 at the top and S2 at two zones lower down, the gray overla
 	• Bottom Pad (o): Connects to the upper-right arc segment of the lower loop for 5, 6, and optionally 8 (illuminating together with the light-gray lower-right overlap section of S2).
 	• Left unconnected, the glass functions immediately as an ultra-low-cost Tier 2 display; connected to a rear zener or decoder PCB, these three islands unlock calligraphically refined digits.
 
+<img width="1024" height="1054" alt="digit general (1)" src="https://github.com/user-attachments/assets/ca127ebc-da3f-43bf-a069-c812e841f0fb" />
+
+---
+
 ## 3. Native Optical Zero-State Detection (Non-Galvanic Isolation)
 
 Unlike traditional 7-segment displays—where the numeral 0 occupies the entire outer perimeter of the character cell—this 4-segment architecture treats 0 as a strictly baseline-anchored, half-height glyph (S1 only). This creates a dedicated upper-half blank zone across every digit, turning the display surface itself into a native optical state indicator.
@@ -128,10 +133,14 @@ Because the upper blank zone aligns horizontally across adjacent digits, a singl
 
 Because the readout is purely optical with no electrical conductors crossing the enclosure boundary, external monitoring equipment remains completely non-galvanically isolated from the display's drive electronics. This eliminates electrical fire or spark hazards in sensitive environments, prevents fluid or gas ingress by avoiding drilled wire feedthroughs on sealed housings, and blocks unwanted thermal conduction paths between the instrument and external sensors.
 
+---
+
 ## 4. Native Optical One-State Detection (1 vs. All Other Digits)
 
 The exact same non-galvanic principle applies to the numeral 1. Because 1 activates exclusively the right-hand vertical stem (S4), the entire left and lower zone occupied by S1, S2, and S3 remains completely blank—whereas 0 and every digit from 2 through 9 illuminate at least one stroke within that S1/S2/S3 region:
 • Single-Sensor 1-Detection: Placing a single photodetector (or narrow lightguide) across the S1/S2/S3 zone reliably detects when a digit equals 1 (blank/unlit across all three strokes) versus 0 or 2–9 (at least one stroke active), preserving the exact same non-galvanic fire-safety, enclosure-sealing, and thermal-isolation benefits.
+
+---
 
 ## 5. Repository Index & Running the Simulators
 
@@ -161,6 +170,7 @@ J kids_4seg_calculator.py	Tier 2	Ultra-miniature 8-button kids' LCD calculator w
 scoreboard_lever_digits.py	Tier 4	Visualizes the 4 lamellae + short-stroke levers (+L1, +L2).
 xiao_4segment_wristband.ino	Tier 2	Starter Arduino sketch for Seeed XIAO 4×4 LED wristband.
 
+---
 
 ## 6. Maker's Corner: Fun & Low-Cost DIY Tips
 
@@ -280,6 +290,8 @@ When a computer lags during single, double, or triple clicks, it is often unclea
        ├── S2 ──[ 1N4148 ]──[ 1.5 kΩ ]──┘         │
        └── GND ───────────────────────────────────┴──[ 100 Ω ]──► GND (Receiver End)
      ```
+
+---
 
 License
 
