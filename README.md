@@ -61,8 +61,6 @@ Every simulator, printable test sheet, and hardware implementation in this repos
   * **Anatomical 4-Key Digit Builder (`S1`–`S4`):** Four buttons arranged in the physical shape of a digit (`S3` top bar, `S2` upper-left, `S1` lower-left, `S4` tall right stem) let children "draw" each numeral directly onto a classic greenish-gray **Tier 2 reflective LCD** (complete with 50% gray `S2`/`S4` overlap shading).
   * **4-Key Math Cluster (`+`, `−`, `÷`, and the 4-Stage `= / OK / × / C` Multi-Tap Key):** Saves even more space on the tiny watch case by combining four actions into one smart button—**1st press:** confirm digit; **2nd press:** confirm full number / calculate (`=`); **3rd press:** multiply (`×`); **4th press:** clear (`C`).
 
-<img width="1110" height="1200" alt="G 4segment_12_glyphs_overview" src="https://github.com" />
-
 ### Tier 3: Solid-Black Intersection
 * **Flip-Up Pen LCD with Rear Semi-Circular Mini-PCB (Zero Extra Hinge Wires):**  
   Designed for an 8 mm pen chassis (6 mm internal hinge zone + 2 mm transition bridge), the display leaves a natural **semi-circular cavity** behind the glass when recessed halfway into the barrel. By etching the `S2`/`S4` intersection as a **single solid island** and routing just **3 short local pins** (`S2`, `S4`, and the shared island) from the rear edge of the glass to a tiny SMD zener-bridge strip PCB in that cavity, the intersection turns **solid black** with full single-layer viewing angles and **zero extra wires** through the hinge:
