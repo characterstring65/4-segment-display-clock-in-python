@@ -5,7 +5,7 @@
 
 # 4-Segment Display Architecture
 
-An ultra-minimalist numeric display architecture built in Python and engineered for low-pin-count hardware, optical wearables, mechanical club scoreboards, and tactile interfaces. Using a custom, fluid **4-segment matrix** ($2^4 = 16$ states), it achieves effortless legibility at the absolute mathematical minimum required to distinguish the digits `0` through `9`.
+An ultra-minimalist numeric display architecture built in Python and engineered for low-pin-count hardware, optical wearables, mechanical club scoreboards, and tactile interfaces. Using a custom, fluid **4-segment matrix** ($2^4 = 16$ states), it achieves effortless legibility at the absolute mathematical minimum required to distinguish the digits `0` through `9`. This makes what is required for LCD displays in placing the contacts at the small side to enable clean and compact flip-up possibility.
 
 Rather than organizing this project around an ever-growing list of individual gadgets and novelties, the architecture is structured around **6 distinct graphical expressions (Visual Tiers)**—ranging from the raw, non-overlapping 4-stroke foundation up to decoded, calligraphically complete typography.
 
