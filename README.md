@@ -252,18 +252,18 @@ When a computer lags during single, double, or triple clicks, it is often unclea
    Because the digits **`1` through `4`** (`1`: `S4`, `2`: `S1+S3`, `3`: `S1+S3+S4`, `4`: `S2+S4`) map cleanly onto the four strokes in the sequence **`S4 → S3 → S1 → S2`**, you can build a simple 4-position rotary selector (e.g., *Off / Low / Medium / High* or 4 preset modes) in either direction without a dedicated decoder chip:
    * **Switch → Display (Manual Input with Diodes):** Wire a 4-position rotary switch directly to your four target outputs (`1`–`4`), and add **6 cheap signal diodes** (`1N4148`) feeding the segment lines (`1` → `S4`; `2` → `S1, S3`; `3` → `S1, S3, S4`; `4` → `S2, S4`). Turning the switch activates each output cleanly while lighting up the matching numeral on an LED display.
    * **Display → 4 Contacts (Passive Tap-Off with 3 Resistors):** When the display itself drives 4 external relays, optocouplers, or control inputs over the existing 4 segment wires, you can decode positions `1`–`4` with minimal passive parts: tap **`S4`** for **`1`**, **`S1`** (or **`S3`**) for **`2`**, **`S2`** (exclusively active on `4` within this range!) for **`4`**, and combine **`S1 + S3 + S4`** through **three summing resistors** into a threshold trigger (transistor/comparator) as a simple 3-input resistor-AND to detect **`3`**.
-16. **Noise-Immune 6-Step Analog DAC Over 4 Display Wires (`0`–`5` Resistor Network) — (Tier 1 / LED DIY):**  
-   If your end goal is to transmit a **6-step analog control voltage** (`0` through `5`) over a long cable run—while simultaneously giving the operator a crisp numeric readout right at the control point—you do not need a microcontroller, PWM filter, or digital-to-analog converter IC at the receiving end. By tapping the four existing LED segment lines (`S1`–`S4`) through just **three weighted resistors** into a low-impedance **`100 Ω` shunt resistor** at the destination, the 4-segment matrix doubles as a native, interference-free **6-level DAC**:
-   * **Why `S1`–`S4` Form an Exact `1–2–3` Weighted Sum for `0`–`5`:**  
-     Because `S1` only participates in the lower loop of `0`, `2`, `3`, and `5` without adding unique step weight, **`S1` is left completely unconnected**. Assigning conductance weights of **`1`** to `S4`, **`2`** to `S3`, and **`3`** to `S2` yields a linear 6-step staircase (`0, 1, 2, 3, 4, 5`) with zero logic gates:
+16. **Noise-Immune Multi-Step Analog DAC Over Display Wires (From 6 Steps to Full `0`–`9` & Multi-Digit) — (Tier 1 / LED DIY):**  
+   If your end goal is to transmit a stepped analog control voltage over a long cable run—while simultaneously giving the operator a crisp numeric readout right at the control point—you do not need a microcontroller, PWM filter, or dedicated DAC chip at the receiving end. By tapping the existing LED segment lines (`S1`–`S4`) through weighted resistors into a low-impedance **`100 Ω` shunt resistor** at the destination, the 4-segment matrix doubles as a native, interference-free stepped DAC:
+   * **Single-Digit Base-6 Mode (`0`–`5` with Zero Logic ICs):**  
+     Because `S1` only participates in the lower loop of `0`, `2`, `3`, and `5` without adding unique step weight, **`S1` is left completely unconnected**. Assigning conductance weights of **`1`** to `S4`, **`2`** to `S3`, and **`3`** to `S2` yields a linear 6-step staircase (`0, 1, 2, 3, 4, 5`) with just three resistors:
      * **`0`** (`S1`) → Weight **`0`**
      * **`1`** (`S4`) → Weight **`1`** (`S4`)
      * **`2`** (`S1 + S3`) → Weight **`2`** (`S3`)
      * **`3`** (`S1 + S3 + S4`) → Weight **`3`** (`S3 + S4`)
      * **`4`** (`S2 + S4`) → Weight **`4`** (`S2 + S4`)
      * **`5`** (`S1 + S2 + S3`) → Weight **`5`** (`S2 + S3`)
-   * **Practical E12 Resistor Values (5.0 V Drive into `100 Ω` Load):**  
-     To prevent the fixed `100 Ω` load resistor from compressing the upper steps, choose series resistors roughly 15× to 47× larger than `100 Ω`. Using standard off-the-shelf **E12 resistors** (`S4 = 4.7 kΩ`, `S3 = 2.2 kΩ`, `S2 = 1.5 kΩ`, and `S1 = open`) produces a clean **~0.10 V per step** (`0.00 V` to `0.50 V`) across the `100 Ω` receiver resistor—ready to be buffered and scaled (`10×` for `0–5 V` or `20×` for `0–10 V`) by a standard non-inverting op-amp:
+   * **Practical E12 Resistor Values (`5.0 V` Drive into `100 Ω` Load):**  
+     To prevent the fixed `100 Ω` load resistor from compressing the upper steps, choose series resistors roughly 15× to 47× larger than `100 Ω`. Using standard **E12 resistors** (`S4 = 4.7 kΩ`, `S3 = 2.2 kΩ`, `S2 = 1.5 kΩ`, and `S1 = open`) produces a clean **~0.10 V per step** (`0.00 V` to `0.50 V`) across the `100 Ω` receiver resistor—ready to be buffered and scaled (`10×` for `0–5 V` or `20×` for `0–10 V`) by a standard non-inverting op-amp:
 
      | Digit | Active Lines | Resistor Sum | Voltage Across `100 Ω` *(5.0 V Supply)* | Step Size | Buffered `10×` Op-Amp Output |
      | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -286,6 +286,13 @@ When a computer lags during single, double, or triple clicks, it is often unclea
        └── GND ───────────────────────────────────┴──[ 100 Ω ]──► GND (Receiver End)
      ```
 
+   * **Scaling Up — Two Options for Higher Resolution:**  
+     1. **Multi-Digit Pure-Resistor Scaling (Zero-Logic Simplicity):** Add a second digit restricted to `0`–`5` using **6× higher conductance** (i.e., resistors 6× smaller, or scaled up to `47 kΩ / 22 kΩ / 15 kΩ` for the units digit and `7.8 kΩ / 3.7 kΩ / 2.5 kΩ` for the "sixes" digit) to obtain **36 clean analog steps (`0`–`35`)**—or use a **10×** weighting ratio for decimal-friendly stepped presets—still using nothing but passive resistors and diodes.
+     2. **Full `0`–`9` Single- or Multi-Digit Precision Mode (For Perfectionists):** Because the passive `1–2–3` resistor ladder (`S4 = 1`, `S3 = 2`, `S2 = 3`) already produces exact weights for **`0, 1, 2, 3, 4, 5`**—and leaves `8` (`S1+S2+S3+S4`) and `9` (`S2+S3+S4`) summing to `6`—you can unlock all ten decimal digits (`0`–`9`) on each digit cell by adding simple 4-input gate logic (or a small decoder) to inject the four missing compensation weights into the summing node:
+        * **`6`** (`S1 ∧ S2 ∧ ¬S3 ∧ ¬S4`): passive sum `3` + **`+3`** compensation = **`6`**
+        * **`7`** (`¬S1 ∧ ¬S2 ∧ S3 ∧ S4`): passive sum `3` + **`+4`** compensation = **`7`**
+        * **`8`** (`S1 ∧ S2 ∧ S3 ∧ S4`): passive sum `6` + **`+2`** compensation = **`8`**
+        * **`9`** (`¬S1 ∧ S2 ∧ S3 ∧ S4`): passive sum `6` + **`+3`** compensation = **`9`**
 ---
 
 License
