@@ -1,5 +1,3 @@
-<img width="1024" height="1054" alt="digit general (1)" src="https://github.com/user-attachments/assets/a60302c1-1255-4fb7-a887-af85ba93fe44" />
-
 
 
 <img width="1110" height="1200" alt="G 4segment_12_glyphs_overview (1)" src="https://github.com/user-attachments/assets/e3e0c0b3-e23a-46d0-94f1-0f0478275147" />
