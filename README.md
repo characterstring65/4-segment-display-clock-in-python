@@ -105,7 +105,7 @@ Because S4 crosses S3 at the top and S2 at two zones lower down, the gray overla
 
 ## 3. Native Optical Zero-State Detection (Non-Galvanic Isolation)
 
-Unlike traditional 7-segment displays—where the numeral 0 occupies the entire outer perimeter of the character cell—this 4-segment architecture treats 0 as a strictly baseline-anchored, half-height glyph (S1 only). This creates a dedicated upper-half blank zone across every digit, turning the display surface itself into a native optical state indicator.
+Unlike traditional 7-segment displays—where the numeral 0 occupies the entire outer perimeter of the character cell—this 4-segment architecture treats 0 as a strictly baseline-anchored, half-height glyph (S1 only). This creates a dedicated upper-half blank zone across every digit, turning the display surface itself into a native optical state indicator. For the number 1 there is an analog story that works.
 
 Core Principle
 
