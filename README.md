@@ -128,14 +128,7 @@ Because the readout is purely optical with no electrical conductors crossing the
 
 ---
 
-## 4. Native Optical One-State Detection (1 vs. All Other Digits)
-
-The exact same non-galvanic principle applies to the numeral 1. Because 1 activates exclusively the right-hand vertical stem (S4), the entire left and lower zone occupied by S1, S2, and S3 remains completely blank—whereas 0 and every digit from 2 through 9 illuminate at least one stroke within that S1/S2/S3 region:
-• Single-Sensor 1-Detection: Placing a single photodetector (or narrow lightguide) across the S1/S2/S3 zone reliably detects when a digit equals 1 (blank/unlit across all three strokes) versus 0 or 2–9 (at least one stroke active), preserving the exact same non-galvanic fire-safety, enclosure-sealing, and thermal-isolation benefits.
-
----
-
-## 5. Repository Index & Running the Simulators
+## 4. Repository Index & Running the Simulators
 
 Intermezzo — A Geeky Mnemonic & Binary Finger Joke ($U = I \times R$):
 Before jumping into the DIY workbench, here is a playful easter egg for the multimeter shunt equation mentioned earlier. Spoken aloud with a calm, dramatic pause—"U... I-R" (sounding like "You... I times R")—Ohm's Law already has a nice ring to it. Better yet, you can "count" it out in binary on a standard QWERTY keyboard:
@@ -165,7 +158,7 @@ xiao_4segment_wristband.ino	Tier 2	Starter Arduino sketch for Seeed XIAO 4×4 LE
 
 ---
 
-## 6. Maker's Corner: Fun & Low-Cost DIY Tips
+## 5. Maker's Corner: Fun & Low-Cost DIY Tips
 
 Good to Know — Custom LCD Glass in Small Batches Is Surprisingly Affordable:
 Many makers assume custom LCD displays require massive factory runs and prohibitive tooling fees. In reality, when a display uses simple single-layer ITO etching, generous trace tolerances, and a minimal pin count (such as this 4-segment architecture), small-batch custom glass fabrication is remarkably inexpensive—well within reach for hobbyists, local clubs, and small-series prototypes.
