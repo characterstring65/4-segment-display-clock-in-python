@@ -22,9 +22,6 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 | **Tier 5** | **Advanced Multi-Lever Mechanical** | Further refined closed-loop silhouettes pushed as far as sliding mechanical lamellae and linkages allow. | Advanced mechanical scoreboard (Option B with full `180°` lower-loop closure and refined linkage mechanics). |
 | **Tier 6** | **Iconic & Calligraphically Complete** | An onboard decoder chip translates the 4 drive lines into many finely shaped sub-segments for textbook typography. | High-end multi-segment LCD modules preserving the simple 4-wire external interface. |
 
-
-<img width="631" height="130" alt="simple numbers (1)" src="https://github.com/user-attachments/assets/80a7d682-97ef-47c5-ab1d-b2949369fd90" />
-
 ### Core Stroke & Digit Definitions
 * **S1:** Fluid lower-left curve (solo `S1` forms **`0`**, seated directly on the baseline at half-height).
 * **S2:** Fluid upper-left curve.
@@ -32,6 +29,9 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 * **S4:** Sharp right-side vertical stem featuring subtle calligraphic detail artifacts.
 
 `0`: `S1` | `1`: `S4` | `2`: `S1+S3` | `3`: `S1+S3+S4` | `4`: `S2+S4` | `5`: `S1+S2+S3` | `6`: `S1+S2` | `7`: `S3+S4` | `8`: `S1+S2+S3+S4` | `9`: `S2+S3+S4`
+
+<img width="631" height="130" alt="simple numbers (1)" src="https://github.com/user-attachments/assets/80a7d682-97ef-47c5-ab1d-b2949369fd90" />
+
 
 ---
 
