@@ -108,7 +108,8 @@ Because S4 crosses S3 at the top and S2 at two zones lower down, the gray overla
 	• Bottom Pad (o): Connects to the upper-right arc segment of the lower loop for 5, 6, and optionally 8 (illuminating together with the light-gray lower-right overlap section of S2).
 	• Left unconnected, the glass functions immediately as an ultra-low-cost Tier 2 display; connected to a rear zener or decoder PCB, these three islands unlock calligraphically refined digits.
 
-<img width="1024" height="1054" alt="digit general (1)" src="https://github.com/user-attachments/assets/ca127ebc-da3f-43bf-a069-c812e841f0fb" />
+<img width="1046" height="118" alt="4 segment" src="https://github.com/user-attachments/assets/38e9c73e-0d98-4e47-b4ab-6e8a8c6723a8" />
+
 
 ---
 
