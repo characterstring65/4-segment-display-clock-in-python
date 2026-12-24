@@ -30,7 +30,7 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 
 `0`: `S1` | `1`: `S4` | `2`: `S1+S3` | `3`: `S1+S3+S4` | `4`: `S2+S4` | `5`: `S1+S2+S3` | `6`: `S1+S2` | `7`: `S3+S4` | `8`: `S1+S2+S3+S4` | `9`: `S2+S3+S4`
 
-<img width="631" height="130" alt="simple numbers (1)" src="https://github.com/user-attachments/assets/80a7d682-97ef-47c5-ab1d-b2949369fd90" />
+<img width="1046" height="118" alt="4 segment" src="https://github.com/user-attachments/assets/6adf877d-15e0-49ca-aaea-a8807728fbfd" />
 
 
 ---
@@ -108,7 +108,7 @@ Because S4 crosses S3 at the top and S2 at two zones lower down, the gray overla
 	• Bottom Pad (o): Connects to the upper-right arc segment of the lower loop for 5, 6, and optionally 8 (illuminating together with the light-gray lower-right overlap section of S2).
 	• Left unconnected, the glass functions immediately as an ultra-low-cost Tier 2 display; connected to a rear zener or decoder PCB, these three islands unlock calligraphically refined digits.
 
-<img width="1046" height="118" alt="4 segment" src="https://github.com/user-attachments/assets/38e9c73e-0d98-4e47-b4ab-6e8a8c6723a8" />
+<img width="1369" height="1408" alt="lcd schema" src="https://github.com/user-attachments/assets/0927906d-606c-4ede-aae0-567445912566" />
 
 
 ---
