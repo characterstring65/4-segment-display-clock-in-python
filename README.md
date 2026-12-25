@@ -92,7 +92,7 @@ To eliminate custom LCD tooling delays and high minimum order quantities (MOQs) 
 • Stockpile "Laser-Customizable" Semi-Finished Rear PCBs:
 To avoid custom LCD tooling delays and high minimum order quantities (MOQs) for smaller runs, a universal LCD glass (with the 8-wire hinge bus on one edge and a fine sub-segment array on the rear edge) can be mass-produced already bonded to a rear PCB. Because an entirely unetched copper sheet would short all rear glass contacts together, the pre-bonded PCB requires chemical-free laser isolation milling before use—either to carve the full custom trace layout from a blank copper pad on demand, or to sever pre-etched default jumper bridges whenever a specific zener bridge or decoder chip is populated.
 
-Single-Layer "Zero-Crossing" Bus-Through ITO Routing (3½ & 4-Digit Ready)
+Single-Layer "Zero-Crossing" Bus-Through ITO Routing (3½ Digit Ready)
 
 To keep single-layer LCD glass tooling at rock-bottom cost while preserving the option to attach a rear zener-logic or decoder PCB later, all transparent ITO traces are routed cleanly from right to left across every digit without a single crossover inside the active viewing area:
 • Three Parallel Horizontal Corridors:
