@@ -28,7 +28,7 @@ Every simulator, printable test sheet, and hardware implementation in this repos
 * **S3:** Shortened top horizontal bar with dynamic design accents.
 * **S4:** Sharp right-side vertical stem featuring subtle calligraphic detail artifacts.
 
-`0`: `S1` | `1`: `S4` | `2`: `S1+S3` | `3`: `S1+S3+S4` | `4`: `S2+S4` | `5`: `S1+S2+S3` | `6`: `S1+S2` | `7`: `S3+S4` | `8`: `S1+S2+S3+S4` | `9`: `S2+S3+S4` | `j`: `S1+S4` | `y`: `S1+S2+S4` | `n`: `S2+S3` |(the plus sign in complex numbers is not heeded and can be space, the minus sign is the S3) |`S1`| `S2` | `S3` | `S4`
+`0`: `S1` | `1`: `S4` | `2`: `S1+S3` | `3`: `S1+S3+S4` | `4`: `S2+S4` | `5`: `S1+S2+S3` | `6`: `S1+S2` | `7`: `S3+S4` | `8`: `S1+S2+S3+S4` | `9`: `S2+S3+S4` | `j`: `S1+S4` | `y`: `S1+S2+S4` | `n`: `S2+S3` |(the plus sign in complex numbernotation is omitted, the minus sign is the S3) |`S1`| `S2` | `S3` | `S4`
 
 
 
